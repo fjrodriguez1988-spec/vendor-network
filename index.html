@@ -30,7 +30,11 @@
   @media (prefers-reduced-motion:reduce){.team,.mark:before,.shine.ready{animation:none}.shine{display:none}}
   .powered{display:flex;justify-content:center;align-items:center;gap:9px;font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:#a9bbca}
   .powered img{height:28px;width:auto}
-  .kicker{margin:34px 0 6px;font-size:11px;font-weight:600;letter-spacing:.32em;text-transform:uppercase;color:var(--gold2)}
+  html[data-list=network] .hero{background:radial-gradient(120% 90% at 50% 0%,#1d6070 0%,#0f3f4c 45%,#082a33 100%)}
+  .switch{display:flex;justify-content:center;gap:0;margin:22px auto 0;width:max-content;max-width:100%;border:1px solid rgba(226,189,114,.55);border-radius:999px;padding:4px;background:rgba(0,0,0,.18)}
+  .switch a{font:700 12px var(--sans);letter-spacing:.1em;text-transform:uppercase;text-decoration:none;color:#d5e0ea;padding:9px 16px;border-radius:999px;white-space:nowrap}
+  .switch a.on{background:var(--gold);color:var(--navy);pointer-events:none}
+  .kicker{margin:22px 0 6px;font-size:11px;font-weight:600;letter-spacing:.32em;text-transform:uppercase;color:var(--gold2)}
   h1{font-family:var(--serif);font-weight:700;font-size:clamp(36px,7vw,60px);line-height:1.05;margin:0 auto 14px;max-width:760px;text-wrap:balance}
   .hero p{margin:0 auto;max-width:560px;color:#d5e0ea;font-size:15px}
   .welcome{max-width:760px;margin:-24px auto 0;position:relative;background:var(--card);border:1px solid var(--line);border-radius:20px;box-shadow:0 18px 40px -22px rgba(8,31,48,.45);padding:20px 22px;display:flex;gap:18px;align-items:center}
@@ -102,6 +106,7 @@
   <div class="lang"><button data-l="en">EN</button><button data-l="es">ES</button></div>
   <div class="mark"><img class="team" src="el_dorado_logo.png" alt="El Dorado Home Group"><span class="shine" aria-hidden="true"></span></div>
   <div class="powered"><span data-t="powered"></span><img src="kw_cary_logo_rev.png" alt="Keller Williams Cary"></div>
+  <nav class="switch"><a id="swT" href="https://fjrodriguez1988-spec.github.io/vendor-list/" data-t="swT"></a><a id="swN" href="https://fjrodriguez1988-spec.github.io/vendor-network/" data-t="swN"></a></nav>
   <div class="kicker" data-t="kicker"></div>
   <h1 data-t="title"></h1>
   <p data-t="sub"></p>
@@ -137,6 +142,7 @@ const T = {
   note:'“Owning a home comes with plenty of ‘who do I call?’ moments. Start here, and if you need something that is not listed, just text us.”',signed:'Freddy and Maria',
   search:'Search a service, business or name',all:'All',call:'Call',text:'Text',email:'Email',web:'Website',es:'Habla español',usedUs:'We used',usedCl:'Clients used',
   none:'Nothing matches that search. Text us and we will help you find someone.',err:'The list could not load. Please try again in a moment.',
+  swT:'Trusted Vendors',swN:'Vendor Network',
   ctaH:'Buying, selling, or know someone who is?',ctaP:'We would love to help you, your family or your friends. Send us a message in English or Spanish.',
   msg:'Hi! I saw your vendor guide and I have a question about buying or selling.',
   disc:'We share these businesses as a courtesy. You choose who you hire, so please ask your own questions and compare options. El Dorado Home Group does not guarantee their work.',
@@ -145,6 +151,7 @@ const T = {
   note:'“Tener casa trae muchos momentos de ‘a quién llamo?’. Empieza aquí, y si necesitas algo que no está en la lista, mándanos un texto.”',signed:'Freddy y Maria',
   search:'Busca un servicio, negocio o nombre',all:'Todos',call:'Llamar',text:'Texto',email:'Correo',web:'Página web',es:'Habla español',usedUs:'Lo usamos',usedCl:'Clientes lo usaron',
   none:'No hay resultados. Mándanos un texto y te ayudamos a encontrar a alguien.',err:'No se pudo cargar la lista. Intenta de nuevo en un momento.',
+  swT:'De confianza',swN:'Red de proveedores',
   ctaH:'Vas a comprar, vender, o conoces a alguien?',ctaP:'Con mucho gusto te ayudamos a ti, a tu familia o a tus amigos. Escríbenos en inglés o en español.',
   msg:'Hola! Vi su guía de proveedores y tengo una pregunta sobre comprar o vender.',
   disc:'Compartimos estos negocios como cortesía. Tú decides a quién contratar, así que haz tus preguntas y compara opciones. El Dorado Home Group no garantiza su trabajo.',
@@ -165,6 +172,7 @@ const LT = {
 };
 const KIND = LT[document.documentElement.dataset.list] ? document.documentElement.dataset.list : 'network';
 Object.keys(T).forEach(k=>Object.assign(T[k], LT[KIND][k]));
+document.getElementById(KIND==='trusted'?'swT':'swN').classList.add('on');
 document.title = LT[KIND].en.kicker + ' | El Dorado Home Group';
 // Industry order on the page and its Spanish name
 const IND = [['Buying and Financing','Compra y financiamiento'],['Insurance','Seguros'],['Inspections and Environmental','Inspecciones y ambiente'],['Remodeling and Construction','Remodelación y construcción'],
