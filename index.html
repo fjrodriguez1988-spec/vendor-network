@@ -1,0 +1,244 @@
+<!doctype html>
+<html lang="en" data-list="network">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Vendor Guide | El Dorado Home Group</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{--navy:#0C2C42;--navy2:#081f30;--gold:#C9973A;--gold2:#e2bd72;--copper:#8a5a24;--cream:#FAF6EF;--ink:#1c2630;--muted:#65727e;--line:#e8e0d0;--card:#fff;
+    --serif:"Cormorant Garamond",Georgia,"Times New Roman",serif;--sans:"Inter",-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--cream);color:var(--ink);font-family:var(--sans);line-height:1.5;-webkit-font-smoothing:antialiased}
+  .hero{background:radial-gradient(120% 90% at 50% 0%,#17476a 0%,var(--navy) 45%,var(--navy2) 100%);color:#fff;text-align:center;padding:18px 18px 46px;position:relative}
+  .hero:after{content:"";position:absolute;left:0;right:0;bottom:0;height:4px;background:linear-gradient(90deg,transparent,var(--gold) 20%,var(--gold2) 50%,var(--gold) 80%,transparent)}
+  .lang{display:flex;justify-content:flex-end;gap:6px;max-width:1080px;margin:0 auto}
+  .lang button{font:600 12px var(--sans);border:1px solid rgba(255,255,255,.3);background:transparent;color:#fff;border-radius:999px;padding:6px 13px;cursor:pointer}
+  .lang button.on{background:var(--gold);border-color:var(--gold);color:var(--navy)}
+  .mark{position:relative;width:min(250px,64%);margin:14px auto 8px;isolation:isolate}
+  .team{display:block;width:100%;height:auto;animation:glow 6s ease-in-out infinite}
+  .mark:before{content:"";position:absolute;inset:-30% -22%;z-index:-1;background:radial-gradient(closest-side,rgba(226,189,114,.30),transparent);animation:halo 6s ease-in-out infinite;pointer-events:none}
+  .shine{position:absolute;inset:0;pointer-events:none;opacity:0;-webkit-mask-size:100% 100%;mask-size:100% 100%;-webkit-mask-repeat:no-repeat;mask-repeat:no-repeat;
+    background:linear-gradient(105deg,transparent 38%,rgba(255,236,178,.55) 45%,#fff 50%,rgba(255,236,178,.55) 55%,transparent 62%) no-repeat;background-size:300% 100%}
+  .shine.ready{opacity:1;animation:sweep 6s cubic-bezier(.45,0,.35,1) infinite}
+  @keyframes sweep{0%{background-position:100% 0}45%,100%{background-position:0% 0}}
+  @keyframes glow{0%,45%,100%{filter:drop-shadow(0 0 0 rgba(226,189,114,0))}22%{filter:drop-shadow(0 0 12px rgba(226,189,114,.55))}}
+  @keyframes halo{0%,100%{opacity:.35;transform:scale(.94)}22%{opacity:1;transform:scale(1.04)}60%{opacity:.35;transform:scale(.94)}}
+  @media (prefers-reduced-motion:reduce){.team,.mark:before,.shine.ready{animation:none}.shine{display:none}}
+  .powered{display:flex;justify-content:center;align-items:center;gap:9px;font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:#a9bbca}
+  .powered img{height:28px;width:auto}
+  .kicker{margin:34px 0 6px;font-size:11px;font-weight:600;letter-spacing:.32em;text-transform:uppercase;color:var(--gold2)}
+  h1{font-family:var(--serif);font-weight:700;font-size:clamp(36px,7vw,60px);line-height:1.05;margin:0 auto 14px;max-width:760px;text-wrap:balance}
+  .hero p{margin:0 auto;max-width:560px;color:#d5e0ea;font-size:15px}
+  .welcome{max-width:760px;margin:-24px auto 0;position:relative;background:var(--card);border:1px solid var(--line);border-radius:20px;box-shadow:0 18px 40px -22px rgba(8,31,48,.45);padding:20px 22px;display:flex;gap:18px;align-items:center}
+  .faces{display:flex;flex:none}
+  .faces img{width:72px;height:72px;border-radius:50%;border:3px solid #fff;box-shadow:0 0 0 1.5px var(--gold);object-fit:cover}
+  .faces img+img{margin-left:-16px}
+  .welcome p{margin:0;font-family:var(--serif);font-style:italic;font-size:19px;line-height:1.35;color:var(--navy)}
+  .welcome span{display:block;margin-top:6px;font:600 11px var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--copper)}
+  .wrap-w{padding:0 16px}
+  .bar{position:sticky;top:0;z-index:5;background:rgba(250,246,239,.96);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);margin-top:22px;padding:12px 16px}
+  .bar-in{max-width:1080px;margin:0 auto}
+  input[type=search]{width:100%;font:500 16px var(--sans);padding:13px 18px;border:1px solid var(--line);border-radius:999px;background:#fff;color:var(--ink)}
+  input[type=search]:focus{outline:2px solid var(--gold);border-color:var(--gold)}
+  .chips{display:flex;gap:8px;overflow-x:auto;padding:10px 0 2px;scrollbar-width:none}
+  .chips::-webkit-scrollbar{display:none}
+  .chips button{flex:none;font:600 13px var(--sans);border:1px solid var(--line);background:#fff;color:var(--navy);border-radius:999px;padding:8px 15px;cursor:pointer}
+  .chips button.on{background:var(--navy);border-color:var(--navy);color:#fff}
+  main{max-width:1080px;margin:0 auto;padding:6px 16px 20px}
+  .sec{margin-top:34px}
+  .sec-h{display:flex;align-items:center;gap:14px;margin-bottom:16px}
+  .sec-h h2{font-family:var(--serif);font-size:30px;line-height:1.1;margin:0;color:var(--navy)}
+  .sec-h i{flex:1;height:1px;background:linear-gradient(90deg,var(--gold),transparent)}
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,315px),1fr));gap:18px}
+  article{background:var(--card);border:1px solid var(--line);border-radius:22px;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 10px 30px -24px rgba(8,31,48,.55);transition:transform .18s,box-shadow .18s}
+  @media (hover:hover){article:hover{transform:translateY(-3px);box-shadow:0 22px 40px -24px rgba(8,31,48,.6)}}
+  .logo{height:150px;display:flex;align-items:center;justify-content:center;padding:18px 24px;border-bottom:3px solid var(--gold);position:relative}
+  .logo img{max-width:100%;max-height:114px;object-fit:contain}
+  .initials{width:88px;height:88px;border-radius:50%;background:var(--navy);color:var(--gold2);display:flex;align-items:center;justify-content:center;font:700 34px var(--serif)}
+  .used{position:absolute;top:10px;left:10px;display:flex;gap:5px;flex-wrap:wrap}
+  .used b{font:700 10px var(--sans);letter-spacing:.08em;text-transform:uppercase;background:var(--navy);color:var(--gold2);border-radius:999px;padding:4px 9px}
+  .body{padding:18px 20px 20px;display:flex;flex-direction:column;flex:1}
+  .type{font-size:11px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--copper)}
+  h3{font-family:var(--serif);font-size:27px;line-height:1.12;margin:4px 0 8px;color:var(--navy)}
+  .one{margin:0 0 14px;font-size:14.5px;color:#3d4a56}
+  .tags{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 14px;padding:0;list-style:none}
+  .tags li{font-size:12px;font-weight:500;background:var(--cream);border:1px solid var(--line);border-radius:7px;padding:3px 9px;color:var(--navy)}
+  .offer{margin:0 0 14px;background:linear-gradient(90deg,#fdf0d3,#fbf6ea);border:1px dashed var(--gold);border-radius:12px;padding:9px 12px;font-size:13px;font-weight:600;color:var(--navy)}
+  .rep{margin-top:auto;display:flex;align-items:center;gap:11px;border-top:1px solid var(--line);padding-top:14px}
+  .av{width:42px;height:42px;border-radius:50%;background:var(--navy);color:var(--gold2);display:flex;align-items:center;justify-content:center;font:700 17px var(--serif);flex:none}
+  .rep strong{display:block;font-size:14.5px;color:var(--navy)}
+  .rep small{display:block;font-size:12px;color:var(--muted)}
+  .badge{margin-left:auto;font-size:11px;font-weight:600;border:1px solid var(--gold);color:var(--navy);border-radius:999px;padding:3px 9px;white-space:nowrap}
+  .info{margin:12px 0 14px;padding:0;list-style:none;font-size:13.5px}
+  .info li{display:flex;gap:10px;align-items:center;padding:3px 0;min-width:0}
+  .info svg{flex:none;width:15px;height:15px;stroke:var(--copper);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+  .info a{color:var(--ink);text-decoration:none;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  .info a:hover{color:var(--copper);text-decoration:underline}
+  .actions{display:flex;gap:8px}
+  .actions a{flex:1;text-align:center;text-decoration:none;font-weight:700;font-size:14px;padding:12px 6px;border-radius:12px;border:1.5px solid var(--navy);color:var(--navy)}
+  .actions a.main{background:var(--navy);color:#fff}
+  .empty{text-align:center;color:var(--muted);padding:44px 10px}
+  .cta{margin-top:56px;background:radial-gradient(110% 120% at 50% 0%,#17476a,var(--navy2) 70%);color:#fff;text-align:center;padding:44px 18px 40px}
+  .cta h3{color:#fff;font-size:34px;margin:0 0 8px}
+  .cta>p{margin:0 auto 28px;max-width:540px;color:#d5e0ea;font-size:15px}
+  .agents{display:flex;flex-wrap:wrap;justify-content:center;gap:18px}
+  .agent{background:rgba(255,255,255,.06);border:1px solid rgba(226,189,114,.35);border-radius:20px;padding:20px;width:min(100%,280px)}
+  .agent img{width:104px;height:104px;border-radius:50%;border:3px solid var(--gold);object-fit:cover}
+  .agent strong{display:block;font:700 22px var(--serif);margin-top:10px}
+  .agent small{display:block;color:#a9bbca;font-size:12.5px;margin-bottom:14px}
+  .agent .actions a{border-color:var(--gold);color:#fff}
+  .agent .actions a.main{background:var(--gold);color:var(--navy)}
+  footer{text-align:center;font-size:12px;color:var(--muted);padding:26px 20px 40px;max-width:760px;margin:0 auto}
+  footer strong{color:var(--navy);display:block;font:700 18px var(--serif);margin-bottom:4px}
+  @media (max-width:560px){.welcome{flex-direction:column;text-align:center;gap:12px}.sec-h h2{font-size:26px}}
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="lang"><button data-l="en">EN</button><button data-l="es">ES</button></div>
+  <div class="mark"><img class="team" src="el_dorado_logo.png" alt="El Dorado Home Group"><span class="shine" aria-hidden="true"></span></div>
+  <div class="powered"><span data-t="powered"></span><img src="kw_cary_logo_rev.png" alt="Keller Williams Cary"></div>
+  <div class="kicker" data-t="kicker"></div>
+  <h1 data-t="title"></h1>
+  <p data-t="sub"></p>
+</header>
+<div class="wrap-w">
+  <div class="welcome">
+    <div class="faces"><img src="team/freddy.jpg" alt="Freddy Rodriguez"><img src="team/maria.jpg" alt="Maria Rodriguez"></div>
+    <p><span data-t="note" style="all:unset"></span><span data-t="signed"></span></p>
+  </div>
+</div>
+<div class="bar"><div class="bar-in">
+  <input type="search" id="q" autocomplete="off">
+  <div class="chips" id="chips"></div>
+</div></div>
+<main id="list"></main>
+<section class="cta">
+  <h3 data-t="ctaH"></h3>
+  <p data-t="ctaP"></p>
+  <div class="agents">
+    <div class="agent"><img src="team/freddy.jpg" alt=""><strong>Freddy Rodriguez</strong><small>El Dorado Home Group · 919-426-7984</small><div class="actions"><a class="main" data-sms="9194267984" data-t="text"></a><a href="tel:+19194267984" data-t="call"></a></div></div>
+    <div class="agent"><img src="team/maria.jpg" alt=""><strong>Maria Rodriguez</strong><small>El Dorado Home Group · 919-671-5108</small><div class="actions"><a class="main" data-sms="9196715108" data-t="text"></a><a href="tel:+19196715108" data-t="call"></a></div></div>
+  </div>
+</section>
+<footer>
+  <strong>El Dorado Home Group</strong>
+  <span data-t="disc"></span><br><br>
+  Francisco (Freddy) Rodriguez, NC license 365776, and Maria Rodriguez, NC license 348900 · El Dorado Home Group, Keller Williams Realty Cary · 525 New Waverly Place, Cary, NC 27518<br>
+  <span data-t="eho"></span>
+</footer>
+<script>
+const T = {
+ en:{powered:'Powered by',kicker:'Vendor Guide',title:'Take care of your home and take care of yourself',sub:'Local businesses for buying, selling and everything after. Choose the one that fits and reach out directly.',
+  note:'“Owning a home comes with plenty of ‘who do I call?’ moments. Start here, and if you need something that is not listed, just text us.”',signed:'Freddy and Maria',
+  search:'Search a service, business or name',all:'All',call:'Call',text:'Text',email:'Email',web:'Website',es:'Habla español',usedUs:'We used',usedCl:'Clients used',
+  none:'Nothing matches that search. Text us and we will help you find someone.',err:'The list could not load. Please try again in a moment.',
+  ctaH:'Buying, selling, or know someone who is?',ctaP:'We would love to help you, your family or your friends. Send us a message in English or Spanish.',
+  msg:'Hi! I saw your vendor guide and I have a question about buying or selling.',
+  disc:'We share these businesses as a courtesy. You choose who you hire, so please ask your own questions and compare options. El Dorado Home Group does not guarantee their work.',
+  eho:'Each office is independently owned and operated. Equal Housing Opportunity.'},
+ es:{powered:'Con el respaldo de',kicker:'Guía de proveedores',title:'Cuida tu hogar y cuídate a ti',sub:'Negocios locales para comprar, vender y todo lo que viene después. Escoge el que te convenga y contáctalo directamente.',
+  note:'“Tener casa trae muchos momentos de ‘a quién llamo?’. Empieza aquí, y si necesitas algo que no está en la lista, mándanos un texto.”',signed:'Freddy y Maria',
+  search:'Busca un servicio, negocio o nombre',all:'Todos',call:'Llamar',text:'Texto',email:'Correo',web:'Página web',es:'Habla español',usedUs:'Lo usamos',usedCl:'Clientes lo usaron',
+  none:'No hay resultados. Mándanos un texto y te ayudamos a encontrar a alguien.',err:'No se pudo cargar la lista. Intenta de nuevo en un momento.',
+  ctaH:'Vas a comprar, vender, o conoces a alguien?',ctaP:'Con mucho gusto te ayudamos a ti, a tu familia o a tus amigos. Escríbenos en inglés o en español.',
+  msg:'Hola! Vi su guía de proveedores y tengo una pregunta sobre comprar o vender.',
+  disc:'Compartimos estos negocios como cortesía. Tú decides a quién contratar, así que haz tus preguntas y compara opciones. El Dorado Home Group no garantiza su trabajo.',
+  eho:'Cada oficina es de propiedad y operación independiente. Igualdad de oportunidad en la vivienda.'}
+};
+// Text that differs between the two hubs (the page's data-list says which one this is)
+const LT = {
+ network:{
+  en:{kicker:'Vendor Network',title:'Our vendor network',sub:'Local businesses we have spoken with across home services, lending, insurance and more. Compare your options and reach out directly.',
+   disc:'This list shares local businesses we have spoken with. Being listed is not a recommendation or an endorsement. You choose who you hire, and we suggest comparing two or three options. We do not receive referral fees or payments for including any business on this list. Some of these businesses have sponsored our community events, which does not affect who we list. We do not guarantee any business\u2019s work, licenses, insurance or pricing, so please ask them directly. Offers are set by each business. You are never required to use any lender, insurance agent or other provider mentioned here.'},
+  es:{kicker:'Red de proveedores',title:'Nuestra red de proveedores',sub:'Negocios locales con los que hemos hablado: servicios para el hogar, préstamos, seguros y más. Compara tus opciones y contáctalos directamente.',
+   disc:'Esta lista comparte negocios locales con los que hemos hablado. Estar en la lista no es una recomendación ni un respaldo. Tú decides a quién contratar, y te sugerimos comparar dos o tres opciones. No recibimos comisiones por referidos ni pagos por incluir a ningún negocio en esta lista. Algunos de estos negocios han patrocinado nuestros eventos comunitarios, lo cual no afecta a quién incluimos. No garantizamos el trabajo, las licencias, los seguros ni los precios de ningún negocio, así que pregúntales directamente. Las ofertas las define cada negocio. Nunca estás obligado a usar ningún prestamista, agente de seguros u otro proveedor mencionado aquí.'}},
+ trusted:{
+  en:{kicker:'Trusted Vendors',title:'Our trusted vendors',sub:'Businesses we have worked with or know well and would point our own clients to. Compare, ask questions and choose what fits you.',
+   disc:'We recommend these businesses based on our own experience. You are free to choose any provider, and we suggest comparing two or three options before you decide. We do not receive referral fees or payments for recommending any business on this list. Some of these businesses have sponsored our community events, which does not affect who we list. We do not guarantee any business\u2019s work, licenses, insurance or pricing, so please ask them directly. Offers are set by each business. You are never required to use any lender, insurance agent or other provider we mention.'},
+  es:{kicker:'Proveedores de confianza',title:'Nuestros proveedores de confianza',sub:'Negocios con los que hemos trabajado o que conocemos bien y que recomendaríamos a nuestros propios clientes. Compara, haz preguntas y escoge el que te convenga.',
+   disc:'Recomendamos estos negocios según nuestra propia experiencia. Eres libre de escoger cualquier proveedor, y te sugerimos comparar dos o tres opciones antes de decidir. No recibimos comisiones por referidos ni pagos por recomendar a ningún negocio de esta lista. Algunos de estos negocios han patrocinado nuestros eventos comunitarios, lo cual no afecta a quién incluimos. No garantizamos el trabajo, las licencias, los seguros ni los precios de ningún negocio, así que pregúntales directamente. Las ofertas las define cada negocio. Nunca estás obligado a usar ningún prestamista, agente de seguros u otro proveedor que mencionemos.'}}
+};
+const KIND = LT[document.documentElement.dataset.list] ? document.documentElement.dataset.list : 'network';
+Object.keys(T).forEach(k=>Object.assign(T[k], LT[KIND][k]));
+document.title = LT[KIND].en.kicker + ' | El Dorado Home Group';
+// Industry order on the page and its Spanish name
+const IND = [['Buying and Financing','Compra y financiamiento'],['Insurance','Seguros'],['Inspections and Environmental','Inspecciones y ambiente'],['Remodeling and Construction','Remodelación y construcción'],
+  ['Home Care','Cuidado del hogar'],['Food, Gifts and Events','Comida, regalos y eventos'],['Other','Otros']];
+const ROLE_ES = {'Owner':'A cargo del negocio','Founder':'A cargo del negocio','Co founder':'Equipo fundador','Insurance Broker':'Agente de seguros','Loan Officer':'Oficial de préstamos','Chef':'Chef','Contact':'Tu contacto'};
+const ROLE_EN = {'Contact':'Your contact','Co founder':'Co founder'};
+const ICON = {
+  phone:'M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z',
+  mail:'M4 4h16a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2z M22 7l-10 6L2 7',
+  globe:'M12 22a10 10 0 1 0 0-20 10 10 0 0 0 0 20z M2 12h20 M12 2a15 15 0 0 1 4 10 15 15 0 0 1-4 10 15 15 0 0 1-4-10 15 15 0 0 1 4-10z',
+  insta:'M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5z M12 16a4 4 0 1 0 0-8 4 4 0 0 0 0 8z M17.5 6.5h.01'};
+const params = new URLSearchParams(location.search);
+let lang = params.get('lang') || ((navigator.language||'').toLowerCase().startsWith('es') ? 'es' : 'en');
+if(!T[lang]) lang='en';
+let vendors = [], ind = '', failed = false;
+const $ = id => document.getElementById(id);
+const es = () => lang==='es';
+const pick = (en,sp) => (es()?sp:en) || en || '';
+const indName = i => { const r=IND.find(x=>x[0]===i); return r ? (es()?r[1]:r[0]) : i; };
+const indOf = v => IND.some(x=>x[0]===v.industry) ? v.industry : 'Other';
+const norm = s => (s||'').normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase();
+const initials = s => s.replace(/\(.*?\)/g,'').replace(/,?\s+(llc|inc)\.?$/i,'').trim().split(/\s+/).slice(0,2).map(w=>w[0]||'').join('').toUpperCase();
+function el(tag, cls, text){ const e=document.createElement(tag); if(cls) e.className=cls; if(text) e.textContent=text; return e; }
+function svg(name){ const ns='http://www.w3.org/2000/svg', s=document.createElementNS(ns,'svg'), p=document.createElementNS(ns,'path'); s.setAttribute('viewBox','0 0 24 24'); p.setAttribute('d',ICON[name]); s.appendChild(p); return s; }
+function anchor(label, href, cls){ const a=el('a', cls||'', label); a.href=href; if(href.startsWith('http')){a.target='_blank'; a.rel='noopener';} return a; }
+function card(v){
+  const a=el('article'), L=T[lang];
+  const logo=el('div','logo'), fallback=()=>el('div','initials',initials(v.company));
+  if(v.logo){ const i=el('img'); i.src=v.logo; i.alt=v.company; i.onerror=()=>i.replaceWith(fallback()); logo.appendChild(i); } else logo.appendChild(fallback());
+  if(v.used && v.used.length){ const u=el('div','used'); v.used.forEach(x=>u.appendChild(el('b','',x==='us'?L.usedUs:L.usedCl))); logo.appendChild(u); }
+  const body=el('div','body');
+  body.append(el('div','type',pick(v.category,v.categoryEs)), el('h3','',v.company), el('p','one',pick(v.en,v.es)));
+  const tags=pick(v.tags,v.tagsEs).split(',').map(s=>s.trim()).filter(Boolean);
+  if(tags.length){ const ul=el('ul','tags'); tags.forEach(t=>ul.appendChild(el('li','',t))); body.appendChild(ul); }
+  if(v.offer) body.appendChild(el('div','offer',pick(v.offer,v.offerEs)));
+  const rep=el('div','rep'), who=el('div');
+  who.append(el('strong','',v.contact), el('small','', es()?(ROLE_ES[v.role]||ROLE_ES.Contact):(ROLE_EN[v.role]||v.role||ROLE_EN.Contact)));
+  rep.append(el('div','av',initials(v.contact||v.company)), who);
+  if(v.spanish) rep.appendChild(el('span','badge',L.es));
+  body.appendChild(rep);
+  const info=el('ul','info'), n=(v.phone||'').replace(/\D/g,'').slice(-10);
+  const row=(icon,label,href)=>{ const li=el('li'); li.append(svg(icon), anchor(label,href)); info.appendChild(li); };
+  if(n) row('phone', `(${n.slice(0,3)}) ${n.slice(3,6)}-${n.slice(6)}`, 'tel:+1'+n);
+  if(v.email) row('mail', v.email, 'mailto:'+v.email);
+  const web=/^https?:\/\//i.test(v.web||'') ? v.web : '';
+  if(web) row('globe', web.replace(/^https?:\/\/(www\.)?/i,'').replace(/\/.*$/,''), web);
+  if(v.ig) row('insta', '@'+v.ig, 'https://www.instagram.com/'+v.ig+'/');
+  body.appendChild(info);
+  const box=el('div','actions');
+  if(n){ box.append(anchor(L.call,'tel:+1'+n,'main'), anchor(L.text,'sms:+1'+n)); }
+  else if(v.email){ box.appendChild(anchor(L.email,'mailto:'+v.email,'main')); if(web) box.appendChild(anchor(L.web,web)); }
+  body.appendChild(box); a.append(logo, body); return a;
+}
+function render(){
+  const L=T[lang]; document.documentElement.lang=lang;
+  document.querySelectorAll('[data-t]').forEach(e=>e.textContent=L[e.dataset.t]);
+  document.querySelectorAll('[data-sms]').forEach(e=>e.href='sms:+1'+e.dataset.sms+'?&body='+encodeURIComponent(L.msg));
+  $('q').placeholder=L.search;
+  document.querySelectorAll('.lang button').forEach(b=>b.classList.toggle('on',b.dataset.l===lang));
+  const present=IND.map(x=>x[0]).filter(i=>vendors.some(v=>indOf(v)===i));
+  $('chips').replaceChildren(...['',...present].map(i=>{ const b=el('button', i===ind?'on':'', i?indName(i):L.all); b.onclick=()=>{ind=i;render(); const l=$('list'); if(l.getBoundingClientRect().top<0) l.scrollIntoView();}; return b; }));
+  const q=norm($('q').value);
+  const show=vendors.filter(v=>(!ind||indOf(v)===ind) && (!q||norm([v.company,v.contact,v.category,v.categoryEs,v.industry,indName(v.industry),v.en,v.es,v.tags,v.tagsEs].join(' ')).includes(q)));
+  const secs=present.map(i=>{ const mine=show.filter(v=>indOf(v)===i); if(!mine.length) return null;
+    const s=el('section','sec'), h=el('div','sec-h'), g=el('div','grid'); h.append(el('h2','',indName(i)), el('i')); g.append(...mine.map(card)); s.append(h,g); return s; }).filter(Boolean);
+  if(!secs.length && (vendors.length||failed)) secs.push(el('div','empty', failed?L.err:L.none));
+  $('list').replaceChildren(...secs);
+}
+// light sweep across the logo, clipped to the logo's own shape
+(()=>{ const img=document.querySelector('.team'), s=document.querySelector('.shine'), m=`url("${img.getAttribute('src')}")`; s.style.webkitMaskImage=m; s.style.maskImage=m; s.classList.add('ready'); })();
+document.querySelectorAll('.lang button').forEach(b=>b.onclick=()=>{lang=b.dataset.l;render();});
+$('q').oninput=render;
+render();
+fetch('vendors.json', {cache:'no-store'}).then(r=>r.json()).then(d=>{vendors=d.vendors||[];render();}).catch(()=>{failed=true;render();});
+</script>
+</body>
+</html>
