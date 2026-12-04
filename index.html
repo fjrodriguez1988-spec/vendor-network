@@ -146,7 +146,7 @@ const T = {
   search:'Search a service, business or name',all:'All',call:'Call',text:'Text',email:'Email',web:'Website',es:'Habla español',usedUs:'We used',usedCl:'Clients used',
   none:'Nothing matches that search. Text us and we will help you find someone.',err:'The list could not load. Please try again in a moment.',
   swT:'Trusted Vendors',swN:'Vendor Network',copy:'Copy referral to share',copied:'Copied! Paste it anywhere',
-  cT1:'I highly recommend',cT2:'is one of the trusted vendors on our El Dorado Home Group list, businesses we or our clients have worked with.',cN1:'I recommend',cN2:'from the El Dorado Home Group vendor network.',gT:'is a trusted vendor recommended by El Dorado Home Group, a list of businesses they and their clients have worked with.',gN:'comes recommended through the El Dorado Home Group vendor network.',ph:'Phone',em:'Email',wb:'Website',own:'Owner',cont:'Contact',ask:'Ask your own questions and compare options.',sgn:'Licensed real estate agents with El Dorado Home Group, Keller Williams Realty Cary. Buying or selling? Text us',full:'Full list',
+  cT1:'I highly recommend',cT2:'is one of the trusted vendors on our El Dorado Home Group list, businesses we or our clients have worked with.',cN1:'I recommend',cN2:'from the El Dorado Home Group vendor network.',gT:'is a trusted vendor recommended by El Dorado Home Group, a list of businesses they and their clients have worked with.',gN:'comes recommended through the El Dorado Home Group vendor network.',ph:'Phone',em:'Email',wb:'Website',own:'Owner',cont:'Contact',ask:'Ask your own questions and compare options.',sgn:'This referral comes from El Dorado Home Group. Thinking about buying or selling a home? Francisco (Freddy) Rodriguez, 919-426-7984, and Maria Rodriguez, 919-671-5108, are licensed real estate agents with Keller Williams Realty Cary.',full:'Full list',
   ctaH:'Buying, selling, or know someone who is?',ctaP:'We would love to help you, your family or your friends. Send us a message in English or Spanish.',
   msg:'Hi! I saw your vendor guide and I have a question about buying or selling.',
   disc:'We share these businesses as a courtesy. You choose who you hire, so please ask your own questions and compare options. El Dorado Home Group does not guarantee their work.',
@@ -156,7 +156,7 @@ const T = {
   search:'Busca un servicio, negocio o nombre',all:'Todos',call:'Llamar',text:'Texto',email:'Correo',web:'Página web',es:'Habla español',usedUs:'Lo usamos',usedCl:'Clientes lo usaron',
   none:'No hay resultados. Mándanos un texto y te ayudamos a encontrar a alguien.',err:'No se pudo cargar la lista. Intenta de nuevo en un momento.',
   swT:'De confianza',swN:'Red de proveedores',copy:'Copiar referido para compartir',copied:'Copiado! Pégalo donde quieras',
-  cT1:'Recomiendo mucho a',cT2:'es uno de los proveedores de confianza de nuestra lista de El Dorado Home Group, negocios con los que hemos trabajado nosotros o nuestros clientes.',cN1:'Recomiendo a',cN2:'de la red de proveedores de El Dorado Home Group.',gT:'es un proveedor de confianza recomendado por El Dorado Home Group, una lista de negocios con los que ellos y sus clientes han trabajado.',gN:'viene recomendado por la red de proveedores de El Dorado Home Group.',ph:'Teléfono',em:'Correo',wb:'Página web',own:'Dueño o fundador',cont:'Contacto',ask:'Haz tus propias preguntas y compara opciones.',sgn:'Agentes de bienes raíces con licencia de El Dorado Home Group, Keller Williams Realty Cary. Vas a comprar o vender? Escríbenos',full:'Lista completa',
+  cT1:'Recomiendo mucho a',cT2:'es uno de los proveedores de confianza de nuestra lista de El Dorado Home Group, negocios con los que hemos trabajado nosotros o nuestros clientes.',cN1:'Recomiendo a',cN2:'de la red de proveedores de El Dorado Home Group.',gT:'es un proveedor de confianza recomendado por El Dorado Home Group, una lista de negocios con los que ellos y sus clientes han trabajado.',gN:'viene recomendado por la red de proveedores de El Dorado Home Group.',ph:'Teléfono',em:'Correo',wb:'Página web',own:'Dueño o fundador',cont:'Contacto',ask:'Haz tus propias preguntas y compara opciones.',sgn:'Este referido viene de El Dorado Home Group. Vas a comprar o vender una casa? Francisco (Freddy) Rodriguez, 919-426-7984, y Maria Rodriguez, 919-671-5108, son agentes de bienes raíces con licencia en Keller Williams Realty Cary.',full:'Lista completa',
   ctaH:'Vas a comprar, vender, o conoces a alguien?',ctaP:'Con mucho gusto te ayudamos a ti, a tu familia o a tus amigos. Escríbenos en inglés o en español.',
   msg:'Hola! Vi su guía de proveedores y tengo una pregunta sobre comprar o vender.',
   disc:'Compartimos estos negocios como cortesía. Tú decides a quién contratar, así que haz tus preguntas y compara opciones. El Dorado Home Group no garantiza su trabajo.',
@@ -214,8 +214,7 @@ function referralText(v){
   if(n) lines.push(`${L.ph}: (${n.slice(0,3)}) ${n.slice(3,6)}-${n.slice(6)}`);
   if(v.email) lines.push(`${L.em}: ${v.email}`);
   if(web) lines.push(`${L.wb}: ${web}`);
-  const who = 'Freddy 919-426-7984, Maria 919-671-5108';
-  lines.push('', L.ask, '', `${L.sgn}: ${who}`);
+  lines.push('', L.ask, '', L.sgn);
   return lines.join('\n');
 }
 async function copyText(t){
