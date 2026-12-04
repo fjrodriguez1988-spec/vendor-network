@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en" data-list="trusted">
+<html lang="en" data-list="network">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -204,7 +204,7 @@ function el(tag, cls, text){ const e=document.createElement(tag); if(cls) e.clas
 function svg(name){ const ns='http://www.w3.org/2000/svg', s=document.createElementNS(ns,'svg'), p=document.createElementNS(ns,'path'); s.setAttribute('viewBox','0 0 24 24'); p.setAttribute('d',ICON[name]); s.appendChild(p); return s; }
 function anchor(label, href, cls){ const a=el('a', cls||'', label); a.href=href; if(href.startsWith('http')){a.target='_blank'; a.rel='noopener';} return a; }
 function referralText(v){
-  const L=T[lang], trusted=document.documentElement.dataset.list==='trusted', n=(v.phone||'').replace(/\D/g,'').slice(-10);
+  const L=T[lang], trusted=document.documentElement.dataset.list==='trusted'||!!v.trusted, n=(v.phone||'').replace(/\D/g,'').slice(-10);
   const web=/^https?:\/\//i.test(v.web||'') ? v.web : '';
   const owner=/^(Owner|Founder)$/i.test(v.role||'');
   const svc=pick(v.category,v.categoryEs), name=v.company+(svc?' ('+svc+')':'');
