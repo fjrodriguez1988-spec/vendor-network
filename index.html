@@ -215,7 +215,7 @@ function referralText(v){
   if(v.email) lines.push(`${L.em}: ${v.email}`);
   if(web) lines.push(`${L.wb}: ${web}`);
   const who = 'Freddy 919-426-7984, Maria 919-671-5108';
-  lines.push('', L.ask, '', `${L.sgn}: ${who}`, `${L.full}: ${location.origin}${location.pathname}`);
+  lines.push('', L.ask, '', `${L.sgn}: ${who}`);
   return lines.join('\n');
 }
 async function copyText(t){
