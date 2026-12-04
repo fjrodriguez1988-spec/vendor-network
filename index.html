@@ -203,22 +203,18 @@ const initials = s => s.replace(/\(.*?\)/g,'').replace(/,?\s+(llc|inc)\.?$/i,'')
 function el(tag, cls, text){ const e=document.createElement(tag); if(cls) e.className=cls; if(text) e.textContent=text; return e; }
 function svg(name){ const ns='http://www.w3.org/2000/svg', s=document.createElementNS(ns,'svg'), p=document.createElementNS(ns,'path'); s.setAttribute('viewBox','0 0 24 24'); p.setAttribute('d',ICON[name]); s.appendChild(p); return s; }
 function anchor(label, href, cls){ const a=el('a', cls||'', label); a.href=href; if(href.startsWith('http')){a.target='_blank'; a.rel='noopener';} return a; }
-// Team members bookmark the page with ?team=freddy, ?team=maria or ?team=1 once; it is remembered on that device.
-const TEAM=(()=>{ try{ const q=new URLSearchParams(location.search).get('team'); if(q!==null) localStorage.setItem('edhgTeam', q||'1'); return localStorage.getItem('edhgTeam')||''; }catch(e){ return ''; } })();
 function referralText(v){
   const L=T[lang], trusted=document.documentElement.dataset.list==='trusted', n=(v.phone||'').replace(/\D/g,'').slice(-10);
   const web=/^https?:\/\//i.test(v.web||'') ? v.web : '';
   const owner=/^(Owner|Founder)$/i.test(v.role||'');
   const svc=pick(v.category,v.categoryEs), name=v.company+(svc?' ('+svc+')':'');
-  const me=TEAM.toLowerCase();
-  const lines=[ me ? (trusted ? `${L.cT1} ${name}. ${v.company} ${L.cT2}` : `${L.cN1} ${name} ${L.cN2}`)
-                   : `${name} ${trusted?L.gT:L.gN}` ];
+  const lines=[ `${name} ${trusted?L.gT:L.gN}` ];
   if(v.contact) lines.push('', `${owner?L.own:L.cont}: ${v.contact}`);
   else lines.push('');
   if(n) lines.push(`${L.ph}: (${n.slice(0,3)}) ${n.slice(3,6)}-${n.slice(6)}`);
   if(v.email) lines.push(`${L.em}: ${v.email}`);
   if(web) lines.push(`${L.wb}: ${web}`);
-  const who = me==='freddy' ? 'Freddy Rodriguez, 919-426-7984' : me==='maria' ? 'Maria Rodriguez, 919-671-5108' : 'Freddy 919-426-7984, Maria 919-671-5108';
+  const who = 'Freddy 919-426-7984, Maria 919-671-5108';
   lines.push('', L.ask, '', `${L.sgn}: ${who}`, `${L.full}: ${location.origin}${location.pathname}`);
   return lines.join('\n');
 }
