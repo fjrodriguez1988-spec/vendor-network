@@ -20,7 +20,8 @@
    "web": "https://www.capitalcls.com",
    "ig": "clscapitalgo",
    "spanish": true,
-   "logo": "logos/33-cls-capital.png"
+   "logo": "logos/33-cls-capital.png",
+   "trusted": true
   },
   {
    "company": "Parker Global Capital",
@@ -40,7 +41,8 @@
    "web": "",
    "ig": "",
    "spanish": true,
-   "logo": "logos/121-parker-global.png"
+   "logo": "logos/121-parker-global.png",
+   "trusted": false
   },
   {
    "company": "Advantage Lending",
@@ -60,7 +62,8 @@
    "web": "https://www.advantagelending.com",
    "ig": "advantagelending_",
    "spanish": false,
-   "logo": "logos/1129-advantage.png"
+   "logo": "logos/1129-advantage.png",
+   "trusted": true
   },
   {
    "company": "First Citizens Bank, Mortgage Division",
@@ -80,7 +83,8 @@
    "web": "https://bankers.firstcitizens.com/mortgage/nc/raleigh/craig-helmers",
    "ig": "",
    "spanish": false,
-   "logo": "logos/127-first-citizens.jpg"
+   "logo": "logos/127-first-citizens.jpg",
+   "trusted": false
   },
   {
    "company": "Wells Fargo Home Mortgage",
@@ -100,7 +104,8 @@
    "web": "https://homeloans.wellsfargo.com/Francisco-Cardona",
    "ig": "",
    "spanish": true,
-   "logo": "logos/1006-wells-fargo.png"
+   "logo": "logos/1006-wells-fargo.png",
+   "trusted": true
   },
   {
    "company": "Comparion Insurance Agency",
@@ -120,7 +125,8 @@
    "web": "https://flow.page/briannapostlethwai_cia_26b_h_n",
    "ig": "",
    "spanish": false,
-   "logo": "logos/1411-comparion.png"
+   "logo": "logos/1411-comparion.png",
+   "trusted": true
   },
   {
    "company": "AAA Environmental Solutions",
@@ -140,7 +146,8 @@
    "web": "https://www.aaaenvirosolutions.com",
    "ig": "",
    "spanish": false,
-   "logo": "logos/533-aaa.png"
+   "logo": "logos/533-aaa.png",
+   "trusted": false
   },
   {
    "company": "ASIST Inspection Services",
@@ -160,7 +167,8 @@
    "web": "https://www.getasist.com",
    "ig": "",
    "spanish": false,
-   "logo": "logos/533-asist.png"
+   "logo": "logos/533-asist.png",
+   "trusted": false
   },
   {
    "company": "TriHome NC",
@@ -180,7 +188,8 @@
    "web": "https://www.trihomenc.com",
    "ig": "",
    "spanish": true,
-   "logo": "logos/546-trihome.png"
+   "logo": "logos/546-trihome.png",
+   "trusted": false
   },
   {
    "company": "Corteza, LLC",
@@ -200,7 +209,8 @@
    "web": "",
    "ig": "",
    "spanish": true,
-   "logo": ""
+   "logo": "",
+   "trusted": true
   },
   {
    "company": "Zarazua Painting",
@@ -220,7 +230,8 @@
    "web": "https://zarazuapainting.com",
    "ig": "",
    "spanish": true,
-   "logo": "logos/1310-zarazua.png"
+   "logo": "logos/1310-zarazua.png",
+   "trusted": false
   },
   {
    "company": "Maravilla Remodels & Additions",
@@ -240,7 +251,8 @@
    "web": "https://www.maravillaremodels.com",
    "ig": "",
    "spanish": true,
-   "logo": "logos/15-maravilla.png"
+   "logo": "logos/15-maravilla.png",
+   "trusted": true
   },
   {
    "company": "Salvador Remodeling, LLC",
@@ -260,7 +272,8 @@
    "web": "",
    "ig": "",
    "spanish": true,
-   "logo": "logos/1054-salvador.png"
+   "logo": "logos/1054-salvador.png",
+   "trusted": true
   },
   {
    "company": "Mr. Soot Chimney",
@@ -280,7 +293,8 @@
    "web": "https://mrsootchimney.net",
    "ig": "",
    "spanish": false,
-   "logo": ""
+   "logo": "",
+   "trusted": false
   },
   {
    "company": "Blue Horizons Carpet Cleaning LLC",
@@ -300,7 +314,8 @@
    "web": "https://www.bluehorizonscarpetcleaning.com",
    "ig": "",
    "spanish": true,
-   "logo": "logos/1292-blue-horizons.png"
+   "logo": "logos/1292-blue-horizons.png",
+   "trusted": true
   },
   {
    "company": "Maribel Cleaning Services LLC",
@@ -320,7 +335,8 @@
    "web": "",
    "ig": "",
    "spanish": true,
-   "logo": "logos/1164-maribel-cleaning.png"
+   "logo": "logos/1164-maribel-cleaning.png",
+   "trusted": false
   },
   {
    "company": "Refreshed Housekeeping",
@@ -340,7 +356,8 @@
    "web": "https://refreshedhousekeeping.com",
    "ig": "",
    "spanish": false,
-   "logo": "logos/1165-refreshed.png"
+   "logo": "logos/1165-refreshed.png",
+   "trusted": true
   },
   {
    "company": "Glowing Glove Company",
@@ -360,7 +377,8 @@
    "web": "https://glowingglove.com",
    "ig": "glowingglovecompany",
    "spanish": false,
-   "logo": "logos/1357-glowing-glove.png"
+   "logo": "logos/1357-glowing-glove.png",
+   "trusted": false
   },
   {
    "company": "Brilliance Cleaning Service LLC",
@@ -380,7 +398,8 @@
    "web": "https://brilliancecleanings.com",
    "ig": "",
    "spanish": true,
-   "logo": "logos/1120-brilliance.png"
+   "logo": "logos/1120-brilliance.png",
+   "trusted": false
   },
   {
    "company": "Comfort Air Heating & Cooling LLC",
@@ -400,7 +419,8 @@
    "web": "https://comfortairnc.com",
    "ig": "",
    "spanish": true,
-   "logo": "logos/107-comfort-air.png"
+   "logo": "logos/107-comfort-air.png",
+   "trusted": true
   },
   {
    "company": "Parker and Company Heating and Air",
@@ -420,7 +440,8 @@
    "web": "https://www.parkercohvac.com",
    "ig": "parkerandcompanyhvac",
    "spanish": false,
-   "logo": "logos/406-parker-company.png"
+   "logo": "logos/406-parker-company.png",
+   "trusted": false
   },
   {
    "company": "Soarbäe Candle Co.",
@@ -440,7 +461,8 @@
    "web": "https://soarbae.com",
    "ig": "soarbaecandles",
    "spanish": false,
-   "logo": "logos/337-soarbae.png"
+   "logo": "logos/337-soarbae.png",
+   "trusted": false
   },
   {
    "company": "Workbench Roasters",
@@ -460,7 +482,8 @@
    "web": "https://www.workbenchroasters.com",
    "ig": "workbenchroasters",
    "spanish": false,
-   "logo": "logos/1154-workbench.png"
+   "logo": "logos/1154-workbench.png",
+   "trusted": false
   },
   {
    "company": "Occasions By M",
@@ -480,7 +503,8 @@
    "web": "https://occasionsbym.com",
    "ig": "",
    "spanish": false,
-   "logo": "logos/1356-occasions-by-m.jpg"
+   "logo": "logos/1356-occasions-by-m.jpg",
+   "trusted": false
   }
  ]
 }
